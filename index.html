@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Nguyen Thanh Long’s portfolio in applied AI, machine learning and computer science.">
+<meta name="theme-color" content="#f5f6f1">
+<title>Nguyen Thanh Long | Applied AI &amp; Machine Learning</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+<div class="wrap masthead-inner">
+<a class="brand" href="#top" aria-label="Nguyen Thanh Long, home"><span class="monogram" aria-hidden="true">NL</span><span>Nguyen Thanh Long</span></a>
+<nav aria-label="Main navigation"><a href="#work">Projects</a><a href="#about">About</a><a href="https://github.com/bananacat12">GitHub</a></nav>
+</div>
+</header>
+<main id="main">
+<section class="hero wrap" id="top" aria-labelledby="name">
+<div class="hero-content">
+<p class="eyebrow">Computer Science · Applied AI</p>
+<h1 id="name">Nguyen<br>Thanh Long<span>.</span></h1>
+<p class="hero-lead">I build AI systems for document retrieval and decision support, and design experiments to evaluate how they perform.</p>
+<div class="actions"><a class="button primary" href="#work">Explore projects</a><a class="button secondary" href="https://github.com/bananacat12">View GitHub</a></div>
+</div>
+<figure class="research-figure" aria-label="Research themes: retrieval, orchestration, sequencing, and evaluation.">
+<div class="figure-header"><span>Research interests</span><span>Applied AI</span></div>
+<div class="figure-diagram">
+<div class="diagram-row"><span class="diagram-block">Documents<br>and data</span><span class="diagram-line" aria-hidden="true"></span><span class="diagram-block diagram-accent">Retrieval<br>and context</span></div>
+<div class="diagram-spine" aria-hidden="true"></div>
+<div class="diagram-row"><span class="diagram-block diagram-accent">Evaluation<br>and evidence</span><span class="diagram-line" aria-hidden="true"></span><span class="diagram-block">Models<br>and agents</span></div>
+</div>
+<figcaption>Retrieval, forecasting, and reproducible evaluation</figcaption>
+</figure>
+</section>
+
+<section class="work-section" id="work" aria-labelledby="work-title">
+<div class="wrap">
+<div class="section-heading"><div><p class="eyebrow">Portfolio</p><h2 id="work-title">Selected work</h2></div><p>Seven projects across AI systems, language models, computer vision, and applied machine learning.</p></div>
+<div class="featured-grid">
+<article class="feature" aria-labelledby="feature-sdr">
+<div class="feature-visual sdr-visual" aria-hidden="true">
+<div class="flow-node">Retrieve</div><div class="flow-link"></div><div class="flow-node">Qualify</div><div class="flow-link"></div><div class="flow-node last-node">Handoff</div>
+</div>
+<div class="feature-body"><p class="eyebrow">Industry internship</p><h3 id="feature-sdr"><a href="#sales-copilot">AI Inbound SDR &amp; Sales Copilot</a></h3><p>A multi-agent system for B2B inquiries, lead qualification and sales handoff.</p></div>
+</article>
+<article class="feature" aria-labelledby="feature-stock">
+<div class="feature-visual stock-visual"><img src="assets/stock-analysis.jpeg" alt="Stock Analysis Desk interface showing stock data and analysis tools" width="829" height="1000" loading="lazy"></div>
+<div class="feature-body"><p class="eyebrow">Applied AI system</p><h3 id="feature-stock"><a href="#stock-desk">Stock Analysis Desk</a></h3><p>Deterministically orchestrated market tools with synthesis by a language model.</p></div>
+</article>
+<article class="feature" aria-labelledby="feature-amr">
+<div class="feature-visual amr-visual"><img src="assets/amr-architecture.png" alt="AMR-Transformer diagram illustrating Gaussian pooling across temporal resolutions" width="1500" height="504" loading="lazy"></div>
+<div class="feature-body"><p class="eyebrow">Research project</p><h3 id="feature-amr"><a href="#amr-transformer">AMR-Transformer</a></h3><p>Adaptive Gaussian pooling for time-series forecasting at multiple resolutions.</p></div>
+</article>
+</div>
+</div>
+</section>
+
+<section class="project-section wrap" aria-labelledby="project-title">
+<div class="section-heading"><div><p class="eyebrow">Project index</p><h2 id="project-title">Methods &amp; evidence</h2></div></div>
+<div class="project-list">
+<details class="project" id="sales-copilot" open>
+<summary><span class="project-category">AI systems</span><span class="project-name">AI Inbound SDR &amp; Sales Copilot</span><span class="disclosure" aria-hidden="true"></span></summary>
+<div class="project-detail">
+<p><strong>Problem.</strong> B2B inquiries need grounded answers, lead qualification and a clear handoff to a sales representative.</p>
+<p><strong>Approach.</strong> Built a LangGraph workflow that combines hybrid retrieval, BANT lead qualification, appointment scheduling and a sales inbox. The evaluation includes retrieval benchmarks, end-to-end scenarios and fault injection.</p>
+<p class="project-note">Industry internship case study. The public description is based on the synthetic NovaTech demo.</p>
+<ul class="tags" aria-label="Technologies"><li>LangGraph</li><li>Hybrid RAG</li><li>FastAPI</li></ul>
+</div>
+</details>
+<details class="project" id="stock-desk">
+<summary><span class="project-category">AI systems</span><span class="project-name">Stock Analysis Desk</span><span class="disclosure" aria-hidden="true"></span></summary>
+<div class="project-detail">
+<p><strong>Problem.</strong> A market question often needs evidence from price data, news and financial tools before it can be answered coherently.</p>
+<p><strong>Approach.</strong> The application uses a code-defined planner and executor to gather inputs, with a language model synthesizing the tool outputs into a response.</p>
+<p class="resource-links"><a href="https://github.com/bananacat12/Mutli-Agent-Stock">Source repository</a><a href="https://bananacat12.github.io/Mutli-Agent-Stock/">Open demo</a></p>
+<ul class="tags" aria-label="Technologies"><li>Python</li><li>Tool orchestration</li><li>LLM synthesis</li></ul>
+</div>
+</details>
+<details class="project" id="amr-transformer">
+<summary><span class="project-category">Forecasting</span><span class="project-name">AMR-Transformer</span><span class="disclosure" aria-hidden="true"></span></summary>
+<div class="project-detail">
+<p><strong>Problem.</strong> A fixed temporal resolution can make it difficult to capture both short fluctuations and slower trends.</p>
+<p><strong>Approach.</strong> In this team project, we used adaptive Gaussian pooling to build representations at several temporal resolutions. The experiment suite includes Electricity, Traffic, Weather, Exchange Rate and ETTh1, with comparisons against MOMENT and ablation studies.</p>
+<p class="resource-links"><a href="https://github.com/bananacat12/Adaptive-MultiResolution-Transformer-AMR-Transformer-">Source repository</a></p>
+<ul class="tags" aria-label="Technologies"><li>Transformers</li><li>Time-series forecasting</li><li>Ablation studies</li></ul>
+</div>
+</details>
+<details class="project" id="context-graph-rag">
+<summary><span class="project-category">Retrieval research</span><span class="project-name">Context RAG &amp; Graph RAG</span><span class="disclosure" aria-hidden="true"></span></summary>
+<div class="project-detail">
+<p><strong>Problem.</strong> Multi-hop questions require evidence that may be spread across passages or documents.</p>
+<p><strong>Approach.</strong> Compared contextual and graph-based retrieval using controlled experiments and a holdout evaluation. The analysis tracks which questions benefit from graph structure and where retrieval loses relevant evidence.</p>
+<ul class="tags" aria-label="Methods"><li>Multi-hop QA</li><li>Graph retrieval</li><li>Holdout evaluation</li></ul>
+</div>
+</details>
+<details class="project" id="open-vocabulary">
+<summary><span class="project-category">Computer vision</span><span class="project-name">Open-Vocabulary Object Detection</span><span class="disclosure" aria-hidden="true"></span></summary>
+<div class="project-detail">
+<p><strong>Problem.</strong> Users should be able to describe an object in Vietnamese and locate it in an image or video.</p>
+<p><strong>Approach.</strong> This prototype normalizes Vietnamese prompts for YOLO-World, applies ByteTrack to track detections in video, and uses MS COCO val2017 to evaluate zero-shot detection.</p>
+<ul class="tags" aria-label="Technologies"><li>YOLO-World</li><li>ByteTrack</li><li>MS COCO</li></ul>
+</div>
+</details>
+<details class="project" id="hdb">
+<summary><span class="project-category">Machine learning</span><span class="project-name">HDB Resale Price Prediction</span><span class="disclosure" aria-hidden="true"></span></summary>
+<div class="project-detail">
+<p><strong>Problem.</strong> Estimate Singapore HDB resale prices from around 221,000 transactions while respecting their chronological order.</p>
+<p><strong>Approach.</strong> The revised pipeline uses time-aware validation, LightGBM and conformal prediction intervals. The repository documents how a random split overstated performance on subsequent transactions.</p>
+<p class="resource-links"><a href="https://github.com/bananacat12/Real-Estate-Price-Prediction">Repository and evaluation</a></p>
+<ul class="tags" aria-label="Technologies"><li>LightGBM</li><li>Temporal validation</li><li>Conformal prediction</li></ul>
+</div>
+</details>
+<details class="project" id="fingraph">
+<summary><span class="project-category">Retrieval prototype</span><span class="project-name">FinGraph-RAG</span><span class="disclosure" aria-hidden="true"></span></summary>
+<div class="project-detail">
+<p><strong>Problem.</strong> Financial and legal questions may require relationships between entities and facts that change over time.</p>
+<p><strong>Approach.</strong> The prototype combines Qdrant vector search with a bitemporal Neo4j knowledge graph. Its demo uses synthetic records to show how the two retrieval paths can work together.</p>
+<ul class="tags" aria-label="Technologies"><li>Neo4j</li><li>Qdrant</li><li>Hybrid retrieval</li></ul>
+</div>
+</details>
+</div>
+</section>
+
+<section class="about-section" id="about" aria-labelledby="about-title">
+<div class="wrap about-inner">
+<div><p class="eyebrow">About</p><h2 id="about-title">From research to working systems.</h2></div>
+<div><p>My background is in Computer Science at Ton Duc Thang University. I work across retrieval-augmented generation, computer vision, and time-series forecasting.</p><p>I’m interested in applied AI and machine learning roles where I can build systems and evaluate them against realistic inputs.</p><div class="actions"><a href="https://github.com/bananacat12">GitHub</a><a href="https://www.linkedin.com/in/long-tyrant-z777z/">LinkedIn</a></div></div>
+</div>
+</section>
+</main>
+<footer><div class="wrap footer-inner"><span>Nguyen Thanh Long</span><a href="#top">Back to top</a></div></footer>
+<script src="main.js" defer></script>
+</body>
+</html>
